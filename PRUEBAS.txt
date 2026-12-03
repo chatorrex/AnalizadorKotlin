@@ -1,0 +1,34 @@
+test_asignacion_condicional_no_es_segura (test_analizador.KotlinAnalyzerTests.test_asignacion_condicional_no_es_segura) ... ok
+test_comentarios_anidados_multilinea (test_analizador.KotlinAnalyzerTests.test_comentarios_anidados_multilinea) ... ok
+test_condicion_debe_ser_boolean (test_analizador.KotlinAnalyzerTests.test_condicion_debe_ser_boolean) ... ok
+test_detectar_error_lexico (test_analizador.KotlinAnalyzerTests.test_detectar_error_lexico) ... ok
+test_detectar_error_semantico (test_analizador.KotlinAnalyzerTests.test_detectar_error_semantico) ... ok
+test_detectar_error_sintactico (test_analizador.KotlinAnalyzerTests.test_detectar_error_sintactico) ... ok
+test_funcion_cantidad_de_argumentos (test_analizador.KotlinAnalyzerTests.test_funcion_cantidad_de_argumentos) ... ok
+test_funcion_debe_retornar (test_analizador.KotlinAnalyzerTests.test_funcion_debe_retornar) ... ok
+test_interpolacion_nombre_inexistente (test_analizador.KotlinAnalyzerTests.test_interpolacion_nombre_inexistente) ... ok
+test_literal_cadena_sin_cerrar (test_analizador.KotlinAnalyzerTests.test_literal_cadena_sin_cerrar) ... ok
+test_llave_de_cierre_faltante (test_analizador.KotlinAnalyzerTests.test_llave_de_cierre_faltante) ... ok
+test_llave_de_cierre_sobrante_no_bloquea (test_analizador.KotlinAnalyzerTests.test_llave_de_cierre_sobrante_no_bloquea) ... ok
+test_numeros_y_operaciones (test_analizador.KotlinAnalyzerTests.test_numeros_y_operaciones) ... ok
+test_programa_completo (test_analizador.KotlinAnalyzerTests.test_programa_completo) ... ok
+test_retorno_en_ambas_ramas (test_analizador.KotlinAnalyzerTests.test_retorno_en_ambas_ramas) ... ok
+test_scope (test_analizador.KotlinAnalyzerTests.test_scope) ... ok
+test_tipos_nullable (test_analizador.KotlinAnalyzerTests.test_tipos_nullable) ... ok
+test_val_no_se_puede_reasignar (test_analizador.KotlinAnalyzerTests.test_val_no_se_puede_reasignar) ... ok
+test_var_si_puede_reasignar (test_analizador.KotlinAnalyzerTests.test_var_si_puede_reasignar) ... ok
+test_variable_no_declarada (test_analizador.KotlinAnalyzerTests.test_variable_no_declarada) ... ok
+test_variable_sin_inicializar (test_analizador.KotlinAnalyzerTests.test_variable_sin_inicializar) ... ok
+test_compila_y_ejecuta_ejemplo (test_compilador.JVMTests.test_compila_y_ejecuta_ejemplo) ... ok
+test_error_real_no_sobrescribe (test_compilador.JVMTests.test_error_real_no_sobrescribe) ... ok
+test_ambitos (test_compilador.TranslationTests.test_ambitos) ... ok
+test_ast (test_compilador.TranslationTests.test_ast) ... ok
+test_compilacion_bloqueada (test_compilador.TranslationTests.test_compilacion_bloqueada) ... ok
+test_cortocircuito (test_compilador.TranslationTests.test_cortocircuito) ... ok
+test_ir_bloqueado (test_compilador.TranslationTests.test_ir_bloqueado) ... ok
+test_ir_completo (test_compilador.TranslationTests.test_ir_completo) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 7.607s
+
+OK
